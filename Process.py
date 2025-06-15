@@ -13,19 +13,20 @@ pytesseract.pytesseract.tesseract_cmd = '/usr/bin/tesseract'
 def load_and_preprocess_image(filepath):
     imagen = cv2.imread(filepath, cv2.IMREAD_GRAYSCALE)
     _, imagen_binaria = cv2.threshold(imagen, 180, 255, cv2.THRESH_BINARY)
-    imagen_agrandada = cv2.resize(imagen_binaria, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC)
+    imagen_agrandada = cv2.resize(imagen_binaria, None, fx=10, fy=10, interpolation=cv2.INTER_CUBIC)
     imagen_denoised = cv2.medianBlur(imagen_agrandada, 3)
     return imagen_denoised
 
 # Función para realizar OCR y extraer texto de la imagen
 def extract_text_from_image(image):
-    texto_extraido = pytesseract.image_to_string(image, config="--psm 3")
+    texto_extraido = pytesseract.image_to_string(image, config="--psm 3 -c tessedit_char_whitelist=0123456789.,-")
     return texto_extraido
 
 # Función para limpiar el texto extraído y obtener coordenadas
 def process_text_for_coordinates(texto_extraido):
     lineas = texto_extraido.splitlines()
     coordenadas = []
+    print(len(lineas))
     for linea in lineas:
         linea = linea.strip('| ').strip()
         if not linea:

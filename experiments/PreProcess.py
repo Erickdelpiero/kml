@@ -9,12 +9,13 @@ import simplekml
 pytesseract.pytesseract.tesseract_cmd = '/usr/bin/tesseract'
 
 # Cargar la imagen en escala de grises
-imagen = cv2.imread("./uploads/Imagen2.png", cv2.IMREAD_GRAYSCALE)
+imagen = cv2.imread("uploads/Imagen2.png", cv2.IMREAD_GRAYSCALE)
 
 # Aplicar binarización
 _, imagen_binaria = cv2.threshold(imagen, 180, 255, cv2.THRESH_BINARY)
 escala = 2
 imagen_agrandada = cv2.resize(imagen_binaria, None, fx=escala, fy=escala, interpolation=cv2.INTER_CUBIC)
+imagen_agrandada.save("ImagenAgrandada")
 
 # Filtro de eliminación de ruido
 imagen_denoised = cv2.medianBlur(imagen_agrandada, 3)

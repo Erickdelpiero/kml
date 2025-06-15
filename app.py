@@ -3,8 +3,8 @@ import Process  # Importamos el archivo Process.py como un módulo
 import os
 
 app = Flask(__name__)
-app.config['UPLOAD_FOLDER'] = 'uploads'
-app.config['KML_FOLDER'] = 'kml_files'
+app.config['UPLOAD_FOLDER'] = 'uploads' # Se usa rutas relativas
+app.config['KML_FOLDER'] = 'kml_files'  # Se usa rutas relativas
 
 #Ruta para la página principal (inicio)
 @app.route('/')
@@ -37,7 +37,6 @@ def edit_text():
     if not coordenadas:
         coordenadas.append(["", ""])  # Agrega una fila vacía con dos entradas vacías
     return render_template("edit_text.html", coordenadas=coordenadas)
-
 
 # Ruta para generar el archivo KML
 @app.route('/generate_kml', methods=['POST'])
