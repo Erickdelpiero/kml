@@ -1,6 +1,7 @@
 from flask import Flask, request, render_template, redirect, url_for, send_file, jsonify
-import Process  # Importamos el archivo Process.py como un módulo
+import Process2  # Importamos el archivo Process2.py como un módulo
 import os
+import Coo_to_Kml
 
 app = Flask(__name__)
 app.config['UPLOAD_FOLDER'] = 'uploads' # Se usa rutas relativas
@@ -20,10 +21,8 @@ def upload_image():
             filepath = os.path.join(app.config['UPLOAD_FOLDER'], file.filename)
             file.save(filepath)
             
-            # Usar funciones de Process.py
-            imagen_preprocesada = Process.load_and_preprocess_image(filepath)  # Leo y acondiciono la imagen
-            texto_extraido = Process.extract_text_from_image(imagen_preprocesada)  # Extraigo el texto
-            coordenadas = Process.process_text_for_coordinates(texto_extraido)  # Texto final limpio
+            # Usar funciones de Process2.py
+            coordenadas = Process2.extraer_coordenadas_imagen(filepath)
             
             # Redirigir a edit_text con las coordenadas procesadas
             return render_template('edit_text.html', coordenadas=coordenadas)
@@ -41,16 +40,20 @@ def edit_text():
 # Ruta para generar el archivo KML
 @app.route('/generate_kml', methods=['POST'])
 def generate_kml():
-    tipo_coordenadas = request.form['tipo_coordenadas']
+    tipo_coordenadas = request.form['tipo_coordenadas']    # 'utm' o 'geograficas'
     zona = request.form.get('zone')
     hemisferio = request.form.get('hemisferio')
     latitudes = request.form.getlist('latitud[]')
     longitudes = request.form.getlist('longitud[]')
-    Newcoordenadas = "\n".join(f"{lat},{lon}" for lat, lon in zip(latitudes, longitudes))
-    coordenadas = Process.process_text_for_coordinates(Newcoordenadas)
-    coordenadas_geograficas = Process.convert_to_geographic(coordenadas, tipo_coordenadas, zona, hemisferio)
-    kml_path = Process.create_kml(coordenadas_geograficas, os.path.join(app.config['KML_FOLDER'], "Polygon.kml"))
-    
+
+    # Une las coordenadas
+    raw_coords = list(zip(latitudes, longitudes))
+    # Limpia/estandariza
+    coordenadas = Coo_to_Kml.process_text_for_coordinates(raw_coords)
+    # Convierte a geográficas si es necesario
+    coordenadas_geograficas = Coo_to_Kml.convert_to_geographic(coordenadas, tipo_coordenadas, zona, hemisferio)
+    # Genera el KML
+    kml_path = Coo_to_Kml.create_kml(coordenadas_geograficas, os.path.join(app.config['KML_FOLDER'], "Polygon.kml"))
     return send_file(kml_path, as_attachment=True)
 
 if __name__ == "__main__":

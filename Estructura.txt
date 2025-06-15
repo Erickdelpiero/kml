@@ -1,6 +1,12 @@
 .
 ├── app.py
+├── CHANGELOG
+├── Coo_to_Kml.py
 ├── Estructura.txt
+├── experiments
+│   ├── PreProcess.py
+│   └── Process.py
+├── files
 ├── Kml
 │   ├── bin
 │   ├── include
@@ -9,16 +15,11 @@
 │   └── pyvenv.cfg
 ├── kml_files
 │   └── Polygon.kml
-├── PreProcess.py
-├── Process.py
+├── Process2.py
 ├── __pycache__
-│   └── Process.cpython-312.pyc
+├── README
 ├── requirements.txt
 ├── static
-│   ├── Fondo2.webp
-│   ├── Fondo3.webp
-│   ├── Fondo4.webp
-│   ├── Fondo5.webp
 │   ├── Fondo.webp
 │   ├── styles2.css
 │   └── styles.css
@@ -26,12 +27,4 @@
 │   ├── edit_text.html
 │   └── index.html
 └── uploads
-    ├── Imagen1.png
-    ├── Imagen2.png
-    ├── Imagen5.png
-    ├── Imagen6.png
-    ├── Imagen8.png
-    ├── P1.png
-    └── Test.png
-
-11 directories, 24 files
+    └── pasted_image.png

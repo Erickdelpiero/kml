@@ -1,0 +1,139 @@
+# Extracción y Digitalización Inteligente de Coordenadas Geoespaciales
+Repositorio profesional para la **digitalización automatizada de coordenadas** (UTM o geográficas) desde imágenes de tablas mediante OCR avanzado, visión por computadora y una interfaz web en Flask. Incluye conversión de coordenadas y generación de archivos KML para uso en plataformas geográficas.
+---
+
+
+## Tabla de Contenido
+- [Descripción General](#descripción-general)
+- [Estructura del Repositorio](#estructura-del-repositorio)
+- [Instalación y Requisitos](#instalación-y-requisitos)
+- [Ejecución Local](#ejecución-local)
+- [Funcionamiento y Flujo](#funcionamiento-y-flujo)
+- [Módulos Clave](#módulos-clave)
+- [Carpetas Relevantes](#carpetas-relevantes)
+- [Contribuciones](#contribuciones)
+- [Autores y Contacto](#autores-y-contacto)
+- [Licencia](#licencia)
+---
+
+
+## Descripción General
+Este proyecto permite **extraer y digitalizar automáticamente coordenadas** desde imágenes de tablas técnicas (por ejemplo, en sectores de energía, construcción o minería) utilizando técnicas modernas de OCR con Tesseract y procesamiento de imagen con OpenCV.  
+Los datos extraídos se convierten automáticamente a formato geográfico (si es necesario) y se exportan a archivos **KML** para su visualización en Google Earth u otros sistemas GIS, todo desde una interfaz web amigable desarrollada en Flask.
+---
+
+
+## Estructura del Repositorio
+<details>
+<summary>Haz clic para desplegar la estructura</summary>
+.
+├── app.py # Servidor Flask principal
+├── Coo_to_Kml.py # Conversión UTM <-> Geográficas y generación de KML
+├── Process2.py # Extracción OCR optimizada de coordenadas desde imagen
+├── experiments/ # Scripts experimentales, versiones previas y legacy
+│   └── Process.py
+├── kml_files/ # Archivos KML generados automáticamente
+├── uploads/ # Imágenes subidas para procesar
+├── static/ # Recursos estáticos (CSS, imágenes)
+├── templates/ # Plantillas HTML para Flask
+├── requirements.txt # Dependencias Python
+├── Kml/ # Entorno virtual (opcional)
+├── CHANGELOG
+├── README
+├── Estructura.txt
+└── files/
+</details>
+---
+
+
+## Instalación y Requisitos
+1. **Clona este repositorio:**
+    ```bash
+    git clone https://github.com/Erickdelpiero/kml.git
+    cd KML
+    ```
+
+2. **Crea y activa el entorno virtual (opcional pero recomendado):**
+    ```bash
+    python -m venv Kml
+    source Kml/bin/activate    # Linux/Mac
+    Kml\Scripts\activate       # Windows
+    ```
+
+3. **Instala las dependencias:**
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+4. **Instala Tesseract OCR y asegúrate de que esté en tu PATH:**
+    - En Ubuntu: `sudo apt-get install tesseract-ocr`
+    - En Windows: [Descarga aquí](https://github.com/tesseract-ocr/tesseract)
+---
+
+## Ejecución Local
+1. Asegúrate de activar tu entorno virtual si aplica.
+2. Ejecuta el servidor Flask:
+    ```bash
+    python app.py
+    ```
+3. Abre tu navegador y accede a [http://localhost:5000](http://localhost:5000)
+---
+
+## Funcionamiento y Flujo
+1. **Carga de imagen:** El usuario sube una imagen de una tabla de coordenadas.
+2. **Extracción OCR:** `Process2.py` segmenta y extrae automáticamente los pares de coordenadas usando visión por computadora y Tesseract.
+3. **Edición y validación:** El usuario puede revisar y editar las coordenadas extraídas en la web antes de generar el KML.
+4. **Conversión y KML:**  
+   - Si las coordenadas están en UTM, `Coo_to_Kml.py` realiza la conversión a geográficas (lat/lon) usando `pyproj`.
+   - Se genera el archivo KML con la secuencia de puntos o polígono, listo para descargar y visualizar en Google Earth o similares.
+5. **Descarga:** El usuario descarga el KML directamente desde la web.
+---
+
+
+## Módulos Clave
+### **1. `Process2.py`**
+- Segmenta filas y columnas en la imagen de la tabla.
+- Extrae las coordenadas usando OCR.
+- Retorna los pares de coordenadas sin transformar su formato.
+
+### **2. `Coo_to_Kml.py`**
+Contiene las funciones responsables de:
+- **`process_text_for_coordinates()`**  
+  Extrae pares de coordenadas de listas o texto plano **sin ninguna transformación**.
+- **`utm_to_latlon(coordenadas, zona, hemisferio)`**  
+  Convierte una lista de coordenadas UTM a latitud/longitud (geográficas).
+- **`create_kml(coordenadas_geograficas, output_path)`**  
+  Genera el archivo KML (puntos/polígono) a partir de una lista de coordenadas geográficas.
+- **Flujo profesional:**  
+  El script no detecta el tipo de coordenadas (UTM o geográficas), el usuario tiene que seleccionar el tipo en la interfaz, y luego producir un KML listo para uso GIS.
+
+### **3. `app.py`**
+- Controla el flujo web.
+- Invoca a `Process2.py` para la extracción y a `Coo_to_Kml.py` para la conversión y generación del KML.
+- Gestiona la carga, validación, edición y descarga.
+---
+
+## Carpetas Relevantes
+- **uploads/**: Imágenes que sube el usuario para extraer coordenadas.
+- **kml_files/**: Archivos KML generados para descarga y visualización GIS.
+- **static/**: CSS, imágenes y recursos visuales del frontend.
+- **templates/**: Plantillas HTML para la interfaz web Flask.
+---
+
+## Contribuciones
+Las contribuciones son bienvenidas. Por favor, crea un Issue o Pull Request siguiendo buenas prácticas y explica claramente tu aporte o mejora propuesta.
+---
+
+## Autor y Contacto
+**Desarrollador**  
+Erick Del Piero Gonzales  
+Erickdelpieroai@gmail.com
+Erickdelpiero@outlook.com
+https://www.linkedin.com/in/erickdelpiero/
+---
+
+## Licencia
+Este proyecto se distribuye bajo licencia MIT.
+---
+
+> Proyecto para la digitalización y gestión inteligente de coordenadas geoespaciales en sectores técnicos, integrando visión por computadora, OCR y automatización geográfica.

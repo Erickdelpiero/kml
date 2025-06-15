@@ -299,4 +299,8 @@ pip-selfcheck.json
 .history
 .ionide
 
+### Ignorar PDFs e imágenes
+*.pdf
+*.png
+
 # End of https://www.toptal.com/developers/gitignore/api/python,flask,venv,opencv,visualstudiocode
