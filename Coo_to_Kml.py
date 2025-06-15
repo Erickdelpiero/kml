@@ -58,13 +58,28 @@ def convert_to_geographic(coordenadas, tipo_coordenadas, zona=None, hemisferio=N
 
 def create_kml(coordenadas_geograficas, output_path="Polygon.kml"):
     """
-    Genera un archivo KML de polígono a partir de coordenadas geográficas.
+    Genera un archivo KML que contiene:
+    - Un polígono con las coordenadas dadas (cerrando el área).
+    - Un punto ("Placemark") para cada coordenada, numerado y etiquetado.
     """
     kml = simplekml.Kml()
     if not coordenadas_geograficas:
         raise ValueError("No hay coordenadas para crear el KML.")
+
+    # Crear polígono (área)
     poligono = kml.newpolygon(name="Área extraída")
+    # Se cierra el polígono repitiendo el primer punto al final
     poligono.outerboundaryis = list(coordenadas_geograficas) + [coordenadas_geograficas[0]]
     poligono.style.polystyle.color = "7d00ff00"  # Verde translúcido
+
+    # Crear placemarks para cada punto
+    for idx, (lon, lat) in enumerate(coordenadas_geograficas, 1):
+        punto = kml.newpoint(
+            name=f"P {idx}",
+            coords=[(lon, lat)]
+        )
+        punto.style.iconstyle.icon.href = "http://maps.google.com/mapfiles/kml/paddle/red-circle.png"
+        punto.style.labelstyle.color = simplekml.Color.yellow  # Etiqueta roja
+
     kml.save(output_path)
     return output_path

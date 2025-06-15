@@ -1,24 +1,332 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
-    <Document id="31">
-        <Style id="38">
-            <PolyStyle id="39">
+    <Document id="1">
+        <Style id="8">
+            <PolyStyle id="9">
                 <color>7d00ff00</color>
                 <colorMode>normal</colorMode>
                 <fill>1</fill>
                 <outline>1</outline>
             </PolyStyle>
         </Style>
-        <Placemark id="33">
+        <Style id="12">
+            <IconStyle id="13">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="14">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="15">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="18">
+            <IconStyle id="19">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="20">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="21">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="24">
+            <IconStyle id="25">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="26">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="27">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="30">
+            <IconStyle id="31">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="32">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="33">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="36">
+            <IconStyle id="37">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="38">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="39">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="42">
+            <IconStyle id="43">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="44">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="45">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="48">
+            <IconStyle id="49">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="50">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="51">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="54">
+            <IconStyle id="55">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="56">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="57">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="60">
+            <IconStyle id="61">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="62">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="63">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="66">
+            <IconStyle id="67">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="68">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="69">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="72">
+            <IconStyle id="73">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="74">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="75">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="78">
+            <IconStyle id="79">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="80">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="81">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="84">
+            <IconStyle id="85">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="86">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="87">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="90">
+            <IconStyle id="91">
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+                <heading>0</heading>
+                <Icon id="92">
+                    <href>http://maps.google.com/mapfiles/kml/paddle/red-circle.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="93">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Placemark id="3">
             <name>Área extraída</name>
-            <styleUrl>#38</styleUrl>
-            <Polygon id="32">
+            <styleUrl>#8</styleUrl>
+            <Polygon id="2">
                 <outerBoundaryIs>
-                    <LinearRing id="36">
-                        <coordinates>-71.7778771742388,-16.690401560369956,0.0 -71.77748431280476,-16.69014430838147,0.0 -71.75115974778814,-16.670564842621722,0.0 -71.74187478380004,-16.65215610744532,0.0 -71.73993131985985,-16.648569345485445,0.0 -71.73660866064807,-16.641532787745064,0.0 -71.73055461234861,-16.62946558902313,0.0 -71.72917021203423,-16.62629577277273,0.0 -71.72750451746333,-16.623102542988235,0.0 -71.72652734735932,-16.62090272082391,0.0 -71.71403130684625,-16.596221213756248,0.0 -71.71340327652317,-16.590846718042428,0.0 -71.71253577281843,-16.585755309525915,0.0 -71.7119854358051,-16.581906086041535,0.0 -71.7778771742388,-16.690401560369956,0.0</coordinates>
+                    <LinearRing id="6">
+                        <coordinates>-79.95744660195417,-6.661098769385072,0.0 -79.95344153529929,-6.664287570564996,0.0 -79.95170928482456,-6.665112381655842,0.0 -79.95100648729218,-6.6646505184023255,0.0 -79.9483465338076,-6.6550820049650525,0.0 -79.94757275406306,-6.653977821843284,0.0 -79.94593098636278,-6.651836182689444,0.0 -79.94325150261996,-6.6485120061342196,0.0 -79.94273041952296,-6.647266357948001,0.0 -79.94189225579711,-6.646247955510688,0.0 -79.93973905386967,-6.643451286789357,0.0 -79.93934997230599,-6.642663575265472,0.0 -79.93865044165173,-6.639852830891625,0.0 -79.93717734737437,-6.635018061454906,0.0 -79.95744660195417,-6.661098769385072,0.0</coordinates>
                     </LinearRing>
                 </outerBoundaryIs>
             </Polygon>
+        </Placemark>
+        <Placemark id="11">
+            <name>P 1</name>
+            <styleUrl>#12</styleUrl>
+            <Point id="10">
+                <coordinates>-79.95744660195417,-6.661098769385072,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="17">
+            <name>P 2</name>
+            <styleUrl>#18</styleUrl>
+            <Point id="16">
+                <coordinates>-79.95344153529929,-6.664287570564996,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="23">
+            <name>P 3</name>
+            <styleUrl>#24</styleUrl>
+            <Point id="22">
+                <coordinates>-79.95170928482456,-6.665112381655842,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="29">
+            <name>P 4</name>
+            <styleUrl>#30</styleUrl>
+            <Point id="28">
+                <coordinates>-79.95100648729218,-6.6646505184023255,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="35">
+            <name>P 5</name>
+            <styleUrl>#36</styleUrl>
+            <Point id="34">
+                <coordinates>-79.9483465338076,-6.6550820049650525,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="41">
+            <name>P 6</name>
+            <styleUrl>#42</styleUrl>
+            <Point id="40">
+                <coordinates>-79.94757275406306,-6.653977821843284,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="47">
+            <name>P 7</name>
+            <styleUrl>#48</styleUrl>
+            <Point id="46">
+                <coordinates>-79.94593098636278,-6.651836182689444,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="53">
+            <name>P 8</name>
+            <styleUrl>#54</styleUrl>
+            <Point id="52">
+                <coordinates>-79.94325150261996,-6.6485120061342196,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="59">
+            <name>P 9</name>
+            <styleUrl>#60</styleUrl>
+            <Point id="58">
+                <coordinates>-79.94273041952296,-6.647266357948001,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="65">
+            <name>P 10</name>
+            <styleUrl>#66</styleUrl>
+            <Point id="64">
+                <coordinates>-79.94189225579711,-6.646247955510688,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="71">
+            <name>P 11</name>
+            <styleUrl>#72</styleUrl>
+            <Point id="70">
+                <coordinates>-79.93973905386967,-6.643451286789357,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="77">
+            <name>P 12</name>
+            <styleUrl>#78</styleUrl>
+            <Point id="76">
+                <coordinates>-79.93934997230599,-6.642663575265472,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="83">
+            <name>P 13</name>
+            <styleUrl>#84</styleUrl>
+            <Point id="82">
+                <coordinates>-79.93865044165173,-6.639852830891625,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="89">
+            <name>P 14</name>
+            <styleUrl>#90</styleUrl>
+            <Point id="88">
+                <coordinates>-79.93717734737437,-6.635018061454906,0.0</coordinates>
+            </Point>
         </Placemark>
     </Document>
 </kml>
