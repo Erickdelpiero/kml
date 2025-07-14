@@ -87,7 +87,7 @@ def extraer_coordenadas_imagen(ruta_img):
 
 # --- 6. Ejemplo de uso ---
 if __name__ == '__main__':
-    ruta_img = '/home/erickdelpiero/Documents/Projects/KML/uploads/Test2.png'
+    ruta_img = '/home/erickdelpiero/Documents/Projects/KML/uploads/Test.png'
     pares_coordenadas = extraer_coordenadas_imagen(ruta_img)
 
     print('\nResultados finales (pares de coordenadas extraídas):')
